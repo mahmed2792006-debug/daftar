@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_src/
+
+Sitemap: https://mahmed2792006-debug.github.io/daftar/sitemap.xml
